@@ -3,7 +3,7 @@ title: "About"
 image: "thomas_headshot.jpg"
 weight: 8
 eyebrow: "About"
-headline: "From startups to global organisations"
+headline: "Hands-on engineering: code, systems, teams."
 tags:
   - "Microservices"
   - "Node.js"
@@ -29,8 +29,8 @@ tags:
   - "Pencils"
 ---
 
-I am a seasoned software engineer delivering technology solutions, from startups to global organisations. I combine hands-on engineering with leading and scaling teams, ensuring code quality and developer growth. 
+I'm a software engineer with fifteen-plus years of shipping — for early-stage startups, scale-ups, and global organisations. I stay hands-on in the code while leading and scaling the teams around it.
 
-Throughout my career, I've launched products that their users have adopted, delivered a regulated health-tech product to market, and led teams that have improved delivery speed, reliability, and customer satisfaction. 
+Along the way I've taken a regulated health-tech product from concept to market, launched products that found genuine adoption, and led teams to measurable gains in delivery speed, reliability, and customer satisfaction.
 
-My focus is on helping organisations embrace new technologies to solve real-world problems.
+These days I help organisations adopt new technologies without losing sight of the problem they're solving.
