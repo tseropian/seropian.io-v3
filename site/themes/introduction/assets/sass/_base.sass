@@ -34,6 +34,8 @@ a
         color: $primary
 
 .container
+    padding-left: 2rem
+    padding-right: 2rem
     @include mobile
         padding-left: 1.25rem
         padding-right: 1.25rem
@@ -73,8 +75,19 @@ details[open]
 details[open] summary
     margin-bottom: .5em
 
+// Full-width layout: containers span the whole viewport. The side gutter lives
+// on .container only (see above), so sections drop theirs and nested
+// containers don't double it. This keeps nav, title and content aligned.
 .container
-    max-width: 1000px
+    max-width: 100%
+
+.section
+    padding-left: 0
+    padding-right: 0
+
+.container .container
+    padding-left: 0
+    padding-right: 0
 
 .noborder
     border-radius: 0px
@@ -154,6 +167,12 @@ details[open] summary
 .navbar
     background-color: $navbar-background-color
     border-bottom: 1px solid $secondary
+
+// Pull the menu left by the first item's padding so its text lines up with
+// the page content below.
+@media screen and (min-width: 1024px)
+    .site-nav .navbar-menu
+        margin-left: -0.75rem
 
 .navbar-burger
     margin-right: auto
@@ -575,3 +594,15 @@ details[open] summary
 
 .contact-social
     margin-top: 1.6rem
+
+// ---- two-column content (e.g. mentoring page) ----
+.two-col
+    display: grid
+    grid-template-columns: 1fr 1fr
+    gap: 2.5rem
+    align-items: start
+    > div
+        min-width: 0
+    @include mobile
+        grid-template-columns: 1fr
+        gap: 1.5rem

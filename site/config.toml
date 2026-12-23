@@ -14,7 +14,7 @@ DefaultContentLanguage           = "en"                    # Default language fo
     email                        = "thomas@seropian.io"   # E-mail address for contact section
     role                         = "Lead / Senior Software Engineer"  # Eyebrow shown above the name in the hero
     twitterHandle                = "@thoomyorke"          # X/Twitter handle used in twitter:site meta tag
-    cvFile                       = "/files/CV_Seropian_Thomas_202601.pdf"  # Canonical CV download, used in hero + work band
+    cvFile                       = "/files/CV_Seropian_Thomas_202611.pdf"  # Canonical CV download, used in hero + work band
     umami                        = true
     # customCSS                  = ["foo.css"]             # Include custom css files placed under assets/
     # customJS                   = ["foo.js"]              # Include custom JavaScript files placed under assets/
@@ -22,7 +22,7 @@ DefaultContentLanguage           = "en"                    # Default language fo
 
     # Configure the home page
     [params.home]
-        bookCallURL              = "/book-a-call"          # Hero "Book a call" button target
+        # bookCallURL            = "/mentoring/"          # Hero "Book a call" button target
         showLatest               = true                    # Show latest blog post summary
         showAllPosts             = false                   # Set true to list all posts on home page, or set false to link to separate blog list page
         allPostsArchiveFormat    = true                    # show all posts in an archive format
@@ -90,12 +90,8 @@ DefaultContentLanguage           = "en"                    # Default language fo
     url     = "/#about"
     weight  = 10
 [[menu.main]]
-    name    = "Work"
-    url     = "/#cv"
-    weight  = 20
-[[menu.main]]
-    name    = "Book a call"
-    url     = "/book-a-call"
+    name    = "Mentoring"
+    url     = "/mentoring/"
     weight  = 25
 [[menu.main]]
     name    = "Links"
