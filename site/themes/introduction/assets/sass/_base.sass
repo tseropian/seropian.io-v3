@@ -196,8 +196,17 @@ details[open] summary
 @media screen and (max-width: 1023px)
     .navbar-menu
         background-color: $navbar-background-color
+        // Open menu is a plain list in the page flow, not a floating card.
+        box-shadow: none
+        padding: 0.25rem 0 0.75rem
+    // Link text lines up with the page content's left edge.
     .navbar-item
-        padding: 0.85rem 1.25rem
+        padding: 0.85rem 0
+    // Burger sits at the left content edge (its 16px icon is centred in a
+    // 3.25rem box, so pull it left by the difference).
+    .navbar-burger
+        margin-left: calc((16px - 3.25rem) / 2)
+        margin-right: 0
 
 .owl-nav
     height: 50px
